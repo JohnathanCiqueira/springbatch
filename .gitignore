@@ -1,33 +1,48 @@
-HELP.md
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
 target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
-
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
+# Diretórios de build do Maven/Gradle
+target/
 build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+out/
 
-### VS Code ###
+# Dependências baixadas
+.mvn/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Arquivos de configuração locais
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
 .vscode/
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*~
+
+# CSV de entrada e saída usados no processamento do Spring Batch
+*.csv.bak
+*.csv.tmp
+data/input/
+data/output/
+
+# Arquivos de ambiente (variáveis locais)
+*.env
+.env.local
+application-*.yml
+application-*.properties
+
+# Arquivos do sistema operacional
+ehthumbs.db
+desktop.ini
